@@ -9,14 +9,20 @@ In order to get started, you will need to make sure that you have some developme
 Node, v6.0.0 or higher
 npm, to update npm to the latest, run this command:
 $ npm install -g npm@latest
+
 Bower, to install bower globally, run this command:
 $ npm install -g bower
+
 PowerSword, to install powersword globally, follow one of these options:
 Option 1
+
 $ npm install -g git://github.build.ge.com/nola-guilds/powersword.git
 Option 2
+
 $ git clone git@github.build.ge.com:dte/powersword.git
+
 $ cd powersword
+
 $ npm link
 
 
